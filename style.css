@@ -1,21 +1,46 @@
+/* Color Variables */
+:root {
+    --primary-bg-color: #212121;
+    --primary-text-color: white;
+    --secondary-bg-color: #b3e2d4;
+    --secondary-text-color: #212121;
+}
+
 * {
     margin: 0;
     padding: 0;
     list-style: none;
-    border: solid rgb(211, 211, 211) 1px;
+    font-family: Helvetica, sans-serif
 }
 
 aside {
-    background-color: rgb(26, 26, 26);
-    color: white;
+    background-color: var(--primary-bg-color);
+    color: var(--primary-text-color);
     padding: 16px;
 }
 
 #main-section {
-    background-color: rgb(174, 245, 174);
+    background-color: var(--secondary-bg-color);
 }
 
 .card {
-    background-color: white;
+    background-color: var(--primary-text-color);
     margin: 8px;
+}
+
+.image-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.image-avatar-big {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+li>span {
+    width: 16px;
+    height: 16px;
 }
