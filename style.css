@@ -2,8 +2,18 @@
 :root {
     --primary-bg-color: #212121;
     --primary-text-color: white;
-    --secondary-bg-color: #b3e2d4;
+    --secondary-bg-color: #e4ffcb;
     --secondary-text-color: #212121;
+    --highlight-color: #40f812;
+    --highlight-background-color: #353535;
+}
+
+/* Fonts */
+
+h1 {
+    font-weight: 400;
+    font-size: 1.8rem;
+    margin-bottom: 24px;
 }
 
 * {
@@ -13,10 +23,109 @@
     font-family: Helvetica, sans-serif
 }
 
+body {
+    display: grid;
+    grid-template-columns: repeat(8, auto);
+    grid-template-rows: auto;
+}
+
 aside {
+    grid-column: 1;
     background-color: var(--primary-bg-color);
     color: var(--primary-text-color);
-    padding: 16px;
+    padding: 24px;
+}
+
+#logo, #logo-container>h1, aside>ul>li>p {
+    display: inline;
+}
+
+aside>ul>li {
+    padding-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+aside>ul>li:hover {
+    color: var(--highlight-color);
+}
+
+aside>ul>li:nth-last-child(3) {
+    margin-top: 24px;
+}
+
+#logo-container {
+    display: flex;
+    align-content: center;
+    gap: 8px;
+}
+
+main {
+    grid-column: 2 / 9;
+    grid-template-rows: repeat(8, auto);
+}
+
+header {
+    grid-row: 1 / 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 40px;
+}
+
+#user-settings {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+#searchbar {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+#site-search {
+    width: 600px;
+    min-height: 32px;
+    border-radius: 16px;
+    border: solid 1px var(--secondary-text-color);
+    background-color: var(--secondary-bg-color);
+}
+
+nav {
+    grid-row: 2 / 3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 40px;
+}
+
+#profile-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+#profile-buttons {
+    display: flex;
+    gap: 24px;
+}
+
+.button-nav {
+    background-color: var(--primary-bg-color);
+    color: var(--secondary-bg-color);
+    height: 40px;
+    min-width: auto;
+    width: 160px;
+    border-radius: 20px;
+    font-size: 1rem;
+    border: none;
+}
+
+.button-nav:hover {
+    background-color: var(--highlight-background-color);
 }
 
 #main-section {

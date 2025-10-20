@@ -56,20 +56,30 @@
     <main>
         
         <header>
-            <img id="icon-search" src="assets/icon-search.svg" heigh="20px" width="20px"/>
-            <input typpe="search" id="site-search" name="site-search">
-            <img id="icon-alert" src="assets/icon-notification.svg" heigh="20px" width="20px"/>
-            <img class="image-avatar" src="assets/profile-picture.jpg" height="40px" width="40px">
-            <p id="username">Remo Moser</p>
+            <div id="searchbar">
+                <img id="icon-search" src="assets/icon-search.svg" heigh="30px" width="30px"/>
+                <input type="search" id="site-search" name="site-search">
+            </div>
+            <div id="user-settings">
+                <img id="icon-alert" src="assets/icon-notification.svg" heigh="24px" width="24px"/>
+                <img class="image-avatar" src="assets/profile-picture.jpg" height="40px" width="40px">
+                <p id="username">Remo Moser</p>
+            </div>
         </header>
         
         <nav>
-            <img class="image-avatar-big" src="assets/profile-picture.jpg" height="80px" width="80px">
-            <p>Hello there</p>
-            <h2>Remo Moser<h2>
-            <button class="button-nav">New</button>
-            <button class="button-nav">Upload</button>    
-            <button class="button-nav">Share</button>
+            <div id="profile-header">
+                <img class="image-avatar-big" src="assets/profile-picture.jpg" height="80px" width="80px">
+                <div>            
+                    <p>Hello there</p>
+                    <h2>Remo Moser<h2>
+                </div>
+            </div>
+            <div id="profile-buttons">
+                <button class="button-nav">New</button>
+                <button class="button-nav">Upload</button>    
+                <button class="button-nav">Share</button>
+            </div>    
         </nav>
         
         <section id="main-section">
