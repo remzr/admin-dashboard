@@ -162,9 +162,28 @@ nav {
     grid-row: 1 / 3;
 }
 
+#announcements>.card {
+    gap: 16px;
+}
+
+#announcements>.card>div:not(:first-child) {
+    border-top: solid 1px var(--highlight-background-color);
+    padding-top: 16px;
+}
+
 #trending {
     grid-column: 6 / 8;
     grid-row: 3 / 6;
+}
+
+#trending>.card {
+    display: flex;
+    gap: 16px;
+}
+
+#trending>.card>div {
+    display: flex;
+    gap: 8px;
 }
 
 .card {
